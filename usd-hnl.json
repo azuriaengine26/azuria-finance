@@ -1,0 +1,9 @@
+{
+  "base": "USD",
+  "quote": "HNL",
+  "rate": "26.8907",
+  "source": "wise",
+  "method": "json",
+  "fetched_at": "2027-01-02T18:11:34.693Z",
+  "url": "https://wise.com/rates/live?source=USD&target=HNL"
+}
